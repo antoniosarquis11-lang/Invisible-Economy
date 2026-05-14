@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Invisible Economy — Every price has a story</title>
+  <meta name="description" content="An interactive prototype revealing the hidden economic systems behind everyday life: coffee, airlines, supermarkets, Spotify, luxury, and delivery apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#home" class="brand" aria-label="Invisible Economy home">
+      <span class="brand-mark">IE</span>
+      <span>Invisible Economy</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#stories">Stories</a>
+      <a href="#mechanisms">Mechanisms</a>
+      <a href="#story">Demo Story</a>
+      <a href="#about">About</a>
+    </nav>
+    <button class="nav-cta" data-scroll="#story">Start exploring</button>
+  </header>
+
+  <main id="home">
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">Interactive economics for everyday life</div>
+        <h1>Every price has a story.</h1>
+        <p>Discover the hidden systems behind coffee, supermarkets, airlines, Spotify, luxury brands, delivery apps, and the objects around you.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-scroll="#stories">Explore stories</button>
+          <button class="secondary-btn" data-scroll="#story">Try X-Ray Mode</button>
+        </div>
+      </div>
+
+      <div class="object-grid reveal" aria-label="Interactive object grid">
+        <button class="object-card active" data-object="coffee">
+          <span class="object-icon">☕</span>
+          <span>Coffee</span>
+          <small>Rent · labor · beans</small>
+        </button>
+        <button class="object-card" data-object="airlines">
+          <span class="object-icon">✈️</span>
+          <span>Airlines</span>
+          <small>Dynamic pricing</small>
+        </button>
+        <button class="object-card" data-object="supermarkets">
+          <span class="object-icon">🛒</span>
+          <span>Supermarkets</span>
+          <small>Data · shelf design</small>
+        </button>
+        <button class="object-card" data-object="spotify">
+          <span class="object-icon">🎧</span>
+          <span>Spotify</span>
+          <small>Algorithms · royalties</small>
+        </button>
+        <button class="object-card" data-object="luxury">
+          <span class="object-icon">⌚</span>
+          <span>Luxury</span>
+          <small>Scarcity · status</small>
+        </button>
+        <button class="object-card" data-object="delivery">
+          <span class="object-icon">🚲</span>
+          <span>Delivery</span>
+          <small>Platforms · fees</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="selected-preview section-pad-small reveal" aria-live="polite">
+      <div class="preview-shell">
+        <div>
+          <div class="eyebrow">Selected investigation</div>
+          <h2 id="preview-title">The Hidden Economy of a €3 Coffee</h2>
+          <p id="preview-text">You paid €3. But the beans are only one tiny part of the story.</p>
+        </div>
+        <button class="primary-btn" data-scroll="#story">Open story</button>
+      </div>
+    </section>
+
+    <section id="stories" class="section-pad stories-section">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Story library</div>
+        <h2>Choose an everyday object.</h2>
+        <p>Each story turns a normal purchase into an interactive investigation.</p>
+      </div>
+
+      <div class="filter-row reveal" role="tablist" aria-label="Filter stories by category">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="food">Food & Drinks</button>
+        <button class="filter" data-filter="platforms">Platforms</button>
+        <button class="filter" data-filter="travel">Travel</button>
+        <button class="filter" data-filter="luxury">Luxury</button>
+      </div>
+
+      <div class="story-grid reveal">
+        <article class="story-card" data-category="food">
+          <div class="story-icon">☕</div>
+          <div class="card-meta">6 min · Beginner</div>
+          <h3>The Hidden Economy of a €3 Coffee</h3>
+          <p>Why your coffee is mostly not about the beans.</p>
+          <button data-scroll="#story">Read investigation →</button>
+        </article>
+        <article class="story-card" data-category="travel">
+          <div class="story-icon">✈️</div>
+          <div class="card-meta">8 min · Intermediate</div>
+          <h3>The Hidden Economy of Airline Tickets</h3>
+          <p>Why the person next to you paid a different price.</p>
+          <button data-future="airlines">Preview idea →</button>
+        </article>
+        <article class="story-card" data-category="food">
+          <div class="story-icon">🛒</div>
+          <div class="card-meta">7 min · Beginner</div>
+          <h3>The Hidden Economy of Supermarkets</h3>
+          <p>How shelves, loyalty cards, and discounts shape your choices.</p>
+          <button data-future="supermarkets">Preview idea →</button>
+        </article>
+        <article class="story-card" data-category="platforms">
+          <div class="story-icon">🎧</div>
+          <div class="card-meta">9 min · Intermediate</div>
+          <h3>The Hidden Economy of Spotify</h3>
+          <p>Why millions of streams do not always make artists rich.</p>
+          <button data-future="spotify">Preview idea →</button>
+        </article>
+        <article class="story-card" data-category="luxury">
+          <div class="story-icon">⌚</div>
+          <div class="card-meta">8 min · Intermediate</div>
+          <h3>The Hidden Economy of Luxury Brands</h3>
+          <p>Why high prices can increase desire.</p>
+          <button data-future="luxury">Preview idea →</button>
+        </article>
+        <article class="story-card" data-category="platforms">
+          <div class="story-icon">🚲</div>
+          <div class="card-meta">7 min · Beginner</div>
+          <h3>The Hidden Economy of Food Delivery</h3>
+          <p>Why convenience is expensive but platforms still struggle.</p>
+          <button data-future="delivery">Preview idea →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="mechanisms" class="section-pad mechanisms-section">
+      <div class="section-heading reveal">
+        <div class="eyebrow">Hidden mechanisms</div>
+        <h2>The patterns behind the price.</h2>
+        <p>Stories are organized around economic mechanisms that appear again and again.</p>
+      </div>
+      <div class="mechanism-grid reveal">
+        <div class="mechanism-card">
+          <span>01</span>
+          <h3>Dynamic pricing</h3>
+          <p>Prices change with timing, demand, scarcity, and user behavior.</p>
+          <small>Airlines · hotels · ride-hailing</small>
+        </div>
+        <div class="mechanism-card">
+          <span>02</span>
+          <h3>Brand premium</h3>
+          <p>A product becomes more valuable through identity, trust, and status.</p>
+          <small>Luxury · sneakers · coffee</small>
+        </div>
+        <div class="mechanism-card">
+          <span>03</span>
+          <h3>Data capture</h3>
+          <p>Companies transform behavior into prediction, targeting, and influence.</p>
+          <small>Supermarkets · Spotify · TikTok</small>
+        </div>
+        <div class="mechanism-card">
+          <span>04</span>
+          <h3>Platform fees</h3>
+          <p>Platforms sit between buyers and sellers, then charge for access.</p>
+          <small>Uber Eats · Airbnb · app stores</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="story-demo section-pad">
+      <div class="story-hero reveal">
+        <div>
+          <div class="eyebrow">Demo story</div>
+          <h2>The Hidden Economy of a €3 Coffee</h2>
+          <p>You pay for coffee. But the money travels through farmers, traders, roasters, landlords, wages, taxes, branding, and city rents before it reaches your cup.</p>
+          <div class="story-actions">
+            <button class="primary-btn" id="xray-toggle">Switch to X-Ray Mode</button>
+            <button class="secondary-btn" data-scroll="#money-breakdown">Follow the money</button>
+          </div>
+        </div>
+        <div class="xray-stage" id="xray-stage" aria-label="Coffee cup X-Ray visual">
+          <div class="steam steam-one"></div>
+          <div class="steam steam-two"></div>
+          <div class="cup">
+            <div class="coffee-surface"></div>
+            <div class="cup-handle"></div>
+          </div>
+          <div class="xray-ring ring-one"></div>
+          <div class="xray-ring ring-two"></div>
+          <span class="xray-label label-rent">Rent</span>
+          <span class="xray-label label-labor">Labor</span>
+          <span class="xray-label label-beans">Beans</span>
+          <span class="xray-label label-brand">Branding</span>
+          <span class="xray-label label-tax">Taxes</span>
+        </div>
+      </div>
+
+      <div class="insight-strip reveal">
+        <div><strong>What you see</strong><span>A cup, a counter, a payment.</span></div>
+        <div><strong>What you do not see</strong><span>A global chain of production and value capture.</span></div>
+        <div><strong>The lesson</strong><span>The price is rarely just about the product.</span></div>
+      </div>
+
+      <div id="money-breakdown" class="chapter reveal">
+        <div class="chapter-copy">
+          <div class="eyebrow">Follow the money</div>
+          <h3>Where does the €3 go?</h3>
+          <p>Click each part of the bar to reveal why it matters. The exact numbers vary by café, but the central idea remains: raw coffee is a small share of the final price.</p>
+        </div>
+        <div class="money-module">
+          <div class="money-bar" aria-label="Coffee price breakdown">
+            <button style="--w:6" data-break="beans"><span>Beans</span></button>
+            <button style="--w:11" data-break="inputs"><span>Inputs</span></button>
+            <button style="--w:26" data-break="wages"><span>Wages</span></button>
+            <button style="--w:22" data-break="rent"><span>Rent</span></button>
+            <button style="--w:14" data-break="taxes"><span>Taxes</span></button>
+            <button style="--w:21" data-break="margin"><span>Margin</span></button>
+          </div>
+          <div class="breakdown-cards">
+            <button class="break-card active" data-break="beans"><strong>€0.18</strong><span>Coffee beans</span></button>
+            <button class="break-card" data-break="inputs"><strong>€0.32</strong><span>Milk, cup, water</span></button>
+            <button class="break-card" data-break="wages"><strong>€0.78</strong><span>Staff wages</span></button>
+            <button class="break-card" data-break="rent"><strong>€0.67</strong><span>Rent & utilities</span></button>
+            <button class="break-card" data-break="taxes"><strong>€0.43</strong><span>Taxes & fees</span></button>
+            <button class="break-card" data-break="margin"><strong>€0.62</strong><span>Café margin</span></button>
+          </div>
+          <div class="break-explanation" id="break-explanation">
+            <strong>Coffee beans:</strong> The raw coffee is usually a surprisingly small part of the final café price.
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter reverse reveal">
+        <div class="supply-chain" aria-label="Supply chain">
+          <div>Farmer</div>
+          <span>→</span>
+          <div>Exporter</div>
+          <span>→</span>
+          <div>Trader</div>
+          <span>→</span>
+          <div>Roaster</div>
+          <span>→</span>
+          <div>Café</div>
+          <span>→</span>
+          <div>Consumer</div>
+        </div>
+        <div class="chapter-copy">
+          <div class="eyebrow">From farm to cup</div>
+          <h3>A simple drink hides a global chain.</h3>
+          <p>The farmer grows the beans. Exporters and traders move them through global markets. Roasters transform them. Cafés sell the final experience. At every step, value is added — but not everyone captures the same value.</p>
+        </div>
+      </div>
+
+      <div class="chapter reveal">
+        <div class="chapter-copy">
+          <div class="eyebrow">Value capture</div>
+          <h3>Who earns the most?</h3>
+          <p>The actors closest to the final consumer often capture more value because they control branding, distribution, location, and the customer relationship.</p>
+        </div>
+        <div class="value-ladder">
+          <div class="ladder-row low"><span>Low capture</span><strong>Coffee farmer</strong></div>
+          <div class="ladder-row mid"><span>Medium capture</span><strong>Roaster / distributor</strong></div>
+          <div class="ladder-row high"><span>High capture</span><strong>Branded café / premium chain</strong></div>
+        </div>
+      </div>
+
+      <div class="hidden-card reveal">
+        <div class="eyebrow">Hidden mechanism</div>
+        <h3>Branding turns a commodity into an experience.</h3>
+        <p>Coffee can be a commodity, but cafés escape pure price competition through design, music, location, packaging, barista culture, origin stories, and atmosphere. The consumer is not only buying caffeine. They are buying identity, comfort, and routine.</p>
+      </div>
+
+      <div class="chapter reverse reveal">
+        <div class="city-map">
+          <div class="map-dot dot-one">Offices</div>
+          <div class="map-dot dot-two">Metro</div>
+          <div class="map-dot dot-three">Tourists</div>
+          <div class="map-cafe">Café</div>
+        </div>
+        <div class="chapter-copy">
+          <div class="eyebrow">Urban economics</div>
+          <h3>Your coffee also pays for city space.</h3>
+          <p>A café near offices, schools, stations, or tourist flows faces stronger demand and higher rent. In dense cities, the price of coffee partly reflects the price of access to a valuable location.</p>
+        </div>
+      </div>
+
+      <div class="myth-reality reveal">
+        <div class="myth-card">
+          <span>Myth</span>
+          <p>“Coffee is expensive because the beans are expensive.”</p>
+        </div>
+        <div class="reality-card">
+          <span>Reality</span>
+          <p>The beans matter, but the final price mostly comes from rent, labor, branding, taxes, equipment, and the café’s business model.</p>
+        </div>
+      </div>
+
+      <div class="quiz-card reveal">
+        <div class="eyebrow">Quick quiz</div>
+        <h3>In a €3 café coffee, what is usually the smallest part of the final price?</h3>
+        <div class="quiz-options">
+          <button data-answer="wrong">Rent</button>
+          <button data-answer="wrong">Staff wages</button>
+          <button data-answer="correct">Coffee beans</button>
+          <button data-answer="wrong">Taxes</button>
+        </div>
+        <div class="quiz-feedback" id="quiz-feedback">Choose an answer to reveal the explanation.</div>
+      </div>
+
+      <div class="takeaway reveal">
+        <h3>Final takeaway</h3>
+        <p>A cup of coffee looks simple, but economically it is a global system in miniature. It connects agriculture, trade, urban rents, labor markets, branding, and consumer psychology.</p>
+        <blockquote>The price of a product is rarely just about the product. It is about the system behind it.</blockquote>
+      </div>
+    </section>
+
+    <section id="about" class="section-pad about-section reveal">
+      <div class="about-box">
+        <div class="eyebrow">Prototype purpose</div>
+        <h2>Built as a static website prototype.</h2>
+        <p>This version is designed for GitHub Pages: no backend, no build step, no dependencies. It uses only HTML, CSS, and JavaScript, so you can drag and drop it into a repository.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
